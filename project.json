@@ -1,0 +1,16 @@
+{
+  "name": "版本特性-2021-10-29的副本",
+  "description": "",
+  "version": "0.0.1",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://surfer-modelling.cleword.cn/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://surfer.cleword.cn/#/system"
+  },
+  "cover": "https://static.cleword.cn/uploads/3e625788/xOH4NtC-QYSuxz9Ukp4X6.webp.png"
+}
